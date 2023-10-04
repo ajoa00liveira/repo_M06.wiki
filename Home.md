@@ -7,4 +7,4 @@ O objetivo deste projeto é o desenvolvimento de um esquema que poderá servir o
 
 Este projeto será composto por 7 sprints:
 
-** Sprint 01:**[Visão do Projeto](https://github.com/ajoa00liveira/repo_M06/wiki/Sprint-01)
+**Sprint 01** [Visão do Projeto](https://github.com/ajoa00liveira/repo_M06/wiki/Sprint-01)
