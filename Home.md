@@ -22,8 +22,6 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 
 * Todo o tipo de informação necessária para que o cliente ganhe interesse e confiança no trabalhador será armazenada no mesmo local, reduzindo o tempo gasto a encontrar o serviço ideal
 
-* Menor necessidade de reunir fisicamente o cliente e o trabalhador, apenas o essencial
-
 * Contacto facilitado para todas as partes
 
-
+* Possibilidade de contratar trabalhadores freelancers para a realização de serviços de empresas
