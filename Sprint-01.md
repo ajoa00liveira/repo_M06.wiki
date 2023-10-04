@@ -1,3 +1,12 @@
+# Visão do Projeto
+------------
+
+O nosso projeto pretende facilitar o processo de contratação de profissionais de arquitetura e design de interiores mesmo com os obstáculos de hoje em dia.
+
+Para isso criámos um programa de software que ajuda nessa situação e simplifica a procura e contratação destes arquitetos e designers.
+
+Este programa vai consistir na ligação e gestão tanto dos utilizadores e de pedidos de procura como de orçamentos e oferta de serviços variados dentro desta área de negócio. Isto auxilia os proprietários de habitações ou somente as empresas de construção civil a terem um contacto direto e com facilidade ao prestador dos serviços procurados.
+
 ----
 
 ## Descrição do problema
