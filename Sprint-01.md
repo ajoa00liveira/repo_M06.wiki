@@ -1,5 +1,4 @@
 # Visão do Projeto
-------------
 
 O nosso projeto pretende facilitar o processo de contratação de profissionais de arquitetura e design de interiores mesmo com os obstáculos de hoje em dia.
 
@@ -17,6 +16,8 @@ Assim, surgiram os seguintes problemas:
 
 * O aumento dos preços diminui a quantidade de opções disponíveis para o cliente, dificultando o processo de procura do mesmo 
 
+----
+
 ## Objetivos e benefícios do negócio
 Esta implementação oferecerá imensos benefícios aos utilizadores:
 
@@ -28,18 +29,28 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 
 * Possibilidade de contratar trabalhadores freelancers para a realização de serviços de empresas
 
+----
+
+## Stakeholders
+
+* A equipa criadora do Software (CEO, Managers, Programadores,etc…)
+* Os Arquitetos e Designers (Empresas, Freelancers, etc…)
+* Clientes (Empresas de construção civil, cliente privado, etc…)
+
+----
+
 ## Diagrama de Contexto
 O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e os principais elementos envolvidos.
 
 ![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1159135868515254392/1159240182608965722/image.png?ex=65304d8d&is=651dd88d&hm=4ac061fe878168b9fc63d5b60383c6178458e6ff745d8d8702362283f4c98f3e&)
 
 ---- 
+
 ## Atores 
 Este sistema vai ter 5 atores:	
 
 
 * **Clientes** —  representa os utilizadores que vão usufruir do website para .Pode ser um cliente ou uma empresa que esteja a contactar.
-
 
 * **Gestor** — representa o cargo que faz a gestão de todos os dados, está também encarregado da cobrança e pagamentos entre o cliente e o arquiteto ou designer.
 
@@ -48,6 +59,8 @@ Este sistema vai ter 5 atores:
 * **Design** — Representa os designers que expõem o seu trabalho no website.
 
 * **LDAP** — sistema externo utilizado pela empresa para o armazenamento de informação.
+
+----
 
 ## Componentes Funcionais
 
