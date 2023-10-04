@@ -11,10 +11,9 @@ O objetivo deste projeto é o desenvolvimento de um esquema que poderá servir o
 Tendo em conta a escassez de habitação e a sobrevalorização da mesma, tem se tornado cada vez mais difícil encontrar um prestador de serviços na área da arquitetura e design que assegure um trabalho condizente com as necessidades e condições do cliente. 
 Assim, surgiram os seguintes problemas:
 
-*A preparação de uma casa para alugar tornou-se demasiado demorada, tornando-a indisponível por mais tempo
+* A preparação de uma casa para alugar tornou-se demasiado demorada, tornando-a indisponível por mais tempo
 
-*O aumento dos preços diminui a quantidade de opções disponíveis para o cliente, dificultando o processo de procura do mesmo 
-
+* O aumento dos preços diminui a quantidade de opções disponíveis para o cliente, dificultando o processo de procura do mesmo 
 
 ## Objetivos e benefícios do negócio
 Esta implementação oferecerá imensos benefícios aos utilizadores:
