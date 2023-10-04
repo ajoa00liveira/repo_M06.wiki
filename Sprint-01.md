@@ -28,7 +28,7 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 
 * Possibilidade de contratar trabalhadores freelancers para a realização de serviços de empresas
 
-##Diagrama de Contexto
+## Diagrama de Contexto
 O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e os principais elementos envolvidos.
 
 ![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1159135868515254392/1159240182608965722/image.png?ex=65304d8d&is=651dd88d&hm=4ac061fe878168b9fc63d5b60383c6178458e6ff745d8d8702362283f4c98f3e&)
