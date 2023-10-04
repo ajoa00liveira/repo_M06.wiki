@@ -24,6 +24,6 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 
 * Menor necessidade de reunir fisicamente o cliente e o trabalhador, apenas o essencial
 
-*Contacto facilitado para todas as partes
+* Contacto facilitado para todas as partes
 
 
