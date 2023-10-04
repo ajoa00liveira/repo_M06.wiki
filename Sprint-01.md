@@ -27,3 +27,7 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 * Contacto facilitado para todas as partes
 
 * Possibilidade de contratar trabalhadores freelancers para a realização de serviços de empresas
+
+
+
+
