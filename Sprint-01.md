@@ -35,7 +35,7 @@ O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e
 
 ---- 
 ## Atores 
-Este sistema vai ter 4 atores:	
+Este sistema vai ter 5 atores:	
 
 
 * **Clientes** —  representa os utilizadores que vão usufruir do website para .Pode ser um cliente ou uma empresa que esteja a contactar.
@@ -43,9 +43,9 @@ Este sistema vai ter 4 atores:
 
 * **Gestor** — representa o cargo que faz a gestão de todos os dados, está também encarregado da cobrança e pagamentos entre o cliente e o arquiteto ou designer.
 
-
 * **Arquiteto** — Representa os arquitetos que expõem o seu trabalho no website.
 
+* **Design** — Representa os designers que expõem o seu trabalho no website.
 
 * **LDAP** — sistema externo utilizado pela empresa para o armazenamento de informação.
 
