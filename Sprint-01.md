@@ -34,6 +34,20 @@ O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e
 ![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1159135868515254392/1159240182608965722/image.png?ex=65304d8d&is=651dd88d&hm=4ac061fe878168b9fc63d5b60383c6178458e6ff745d8d8702362283f4c98f3e&)
 
 ---- 
+## Atores 
+Este sistema vai ter 4 atores:	
+
+
+* **Clientes** —  representa os utilizadores que vão usufruir do website para .Pode ser um cliente ou uma empresa que esteja a contactar.
+
+
+* **Gestor** — representa o cargo que faz a gestão de todos os dados, está também encarregado da cobrança e pagamentos entre o cliente e o arquiteto ou designer.
+
+
+* **Arquiteto** — Representa os arquitetos que expõem o seu trabalho no website.
+
+
+* **LDAP** — sistema externo utilizado pela empresa para o armazenamento de informação.
 
 ## Componentes Funcionais
 
