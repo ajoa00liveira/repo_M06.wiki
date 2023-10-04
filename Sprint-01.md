@@ -33,6 +33,26 @@ O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e
 
 ![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1159135868515254392/1159240182608965722/image.png?ex=65304d8d&is=651dd88d&hm=4ac061fe878168b9fc63d5b60383c6178458e6ff745d8d8702362283f4c98f3e&)
 
+---- 
+
+## Componentes Funcionais
+
+Procurar Serviços: Procura e apresenta os trabalhos dos designers e arquitetos. Em seguida pode escolher entre os vários profissionais para a realização do serviço.
+
+Gestão de Dados: O gestor utilizando este componente guarda os dados e realiza a gestão de utilizadores/clientes, pedidos e orçamentos. Sendo preciso a atualização de certos dados o gestor faz a atualização dos mesmos. 
+
+Expõe os seus Serviços: É publicado no software os serviços que os designers e arquitetos querem apresentar para possíveis clientes. A partir desse momento o serviço fica publico e pode ser visto por qualquer cliente interessado.
+
+
+Este software deve ter em conta que tem que realizar as seguintes funções:
+
+* Existência de contacto direto entre o Cliente/Empresa Privada e os Designers/Arquitetos;
+
+* Notificações sobre atualizações acerca dos serviços fornecidos (Que teve início, fim, algo atrasou, etc…);
+
+* Formas de pagamento via online para uma fácil compra do serviço de terceiros;
+
+* Sistemas de Registros e Logins onde seja possível conferir perfis e os diversos serviços que a pessoa pode fazer. No caso do cliente criar um perfil onde tenha as suas necessidades de serviço.
 
 
 
