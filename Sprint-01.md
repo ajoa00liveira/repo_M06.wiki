@@ -64,12 +64,11 @@ Este sistema vai ter 5 atores:
 
 ## Componentes Funcionais
 
-Procurar Serviços: Procura e apresenta os trabalhos dos designers e arquitetos. Em seguida pode escolher entre os vários profissionais para a realização do serviço.
+Central Cliente: O cliente pode procurar, alugar e anular serviços. Permite o contacto com os trabalhadores e o pagamento pelos seus serviços.
 
 Gestão de Dados: O gestor utilizando este componente guarda os dados e realiza a gestão de utilizadores/clientes, pedidos e orçamentos. Sendo preciso a atualização de certos dados o gestor faz a atualização dos mesmos. 
 
-Expõe os seus Serviços: É publicado no software os serviços que os designers e arquitetos querem apresentar para possíveis clientes. A partir desse momento o serviço fica publico e pode ser visto por qualquer cliente interessado.
-
+Central Especialistas: Os especialistas publicam e partilham os seus serviços fazendo contacto direto com os clientes também é possivel para o especialista cancelar serviços previamente alugados e fazer orçamentos aos mesmos. 
 
 Este software deve ter em conta que tem que realizar as seguintes funções:
 
