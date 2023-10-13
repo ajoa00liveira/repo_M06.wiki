@@ -58,7 +58,6 @@ Este sistema vai ter 5 atores:
 
 * **Design** — Representa os designers que expõem o seu trabalho no website.
 
-* **Sistema** — sistema externo utilizado pela empresa para o armazenamento de informação.
 
 ----
 
