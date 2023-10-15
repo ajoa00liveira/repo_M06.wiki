@@ -6,17 +6,18 @@ O objetivo deste projeto é o desenvolvimento de um esquema que poderá servir o
 
 Este projeto será composto por 7 sprints:
 
-* Sprint 01 [Visão do Projeto](SP01.VisaoProjeto.md)
+* Sprint 01 - Visao Projeto [[Raw](SP01.VisaoProjeto.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP01.VisaoProjeto)]
 
-* Sprint 02 [Definiçao do projeto](SP02.DefenicaoNegocio.md)
+* Sprint 02 - Definiçao do projeto [[Raw](SP02.DefenicaoNegocio.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP02.DefenicaoNegocio)]
 
-* Sprint 03 [Definiçao dos requesitos](SP03.DefenicaoRequesitos.md)
+* Sprint 03 - Definiçao dos requesitos [[Raw](SP03.DefenicaoRequesitos.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP03.DefenicaoRequesitos)]
 
-* Sprint 04 [Planeamento do Projeto](SP04.PlaneamentoProjeto.md)
+* Sprint 04 - Planeamento do Projeto [[Raw](SP04.PlaneamentoProjeto.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP04.PlaneamentoProjeto)]
 
-* Sprint 05 [Desenvolvimento 1](SP05.DevSprint.md)
+* Sprint 05 - Desenvolvimento 1 [[Raw](SP05.DevSprint.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP05.DevSprint)]
 
-* Sprint 06 [Desenvolvimento 2](SP06.DevSprint.md)
+* Sprint 06 - Desenvolvimento 2 [[Raw](SP06.DevSprint.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP06.DevSprint)]
+
 
 
 
