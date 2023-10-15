@@ -42,13 +42,12 @@ Esta implementação oferecerá imensos benefícios aos utilizadores:
 ## Diagrama de Contexto
 O diagrama de contexto, apresentado abaixo, ilustra os utilizadores do sistema e os principais elementos envolvidos.
 
-![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1159135868515254392/1159511104737792020/image.png?ex=653149de&is=651ed4de&hm=c345dd665d929791d43d87bb9bf936dcdc82de162cae1af9d4790cd9218a1b77&)
+![Diagrama de Contexto](imagens/Imagem_DC.png)
 
 ---- 
 
 ## Atores 
 Este sistema vai ter 4 atores:	
-
 
 * **Clientes** —  representa os utilizadores que vão usufruir do website para .Pode ser um cliente ou uma empresa que esteja a contactar.
 
