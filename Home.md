@@ -4,6 +4,9 @@ Bem vindo á pagina wiki do nosso trabalho.
 
 O objetivo deste projeto é o desenvolvimento de um esquema que poderá servir outros utilizadores que tenham como objetivo a criação de uma solução de software para a agilização na contratação de serviços de arquitetura e design de interiores.
 
+![Diagrama de Contexto](Imagens/Imagem_Logotipo.png)
+
+
 Este projeto será composto por 7 sprints:
 
 * Sprint 01 - Visao Projeto [[Raw](SP01.VisaoProjeto.md) | [Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP01.VisaoProjeto)]
