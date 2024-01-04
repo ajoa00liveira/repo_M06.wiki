@@ -21,5 +21,8 @@ Este projeto será composto por 7 sprints:
 
 * Sprint 06 - Desenvolvimento 2 ([Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP06.DevSprint))
 
+* Sprint 07  - Desenvolvimento 3 ([Github](https://github.com/ajoa00liveira/repo_M06/wiki/SP07.DevSprint))
+
+
 
 
